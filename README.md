@@ -23,6 +23,7 @@ Learnova AI brings the full learning loop into one calm workspace:
 - Interactive “Build my learning path” experience
 - Goal-based 7-day plan generation demo
 - AI quiz, plan-maker, and tracker interface concepts
+- Live Learning Studio (`app.html`) with an adaptive quiz, AI doubt helper, focus timer, learner badges, streaks, and a career roadmap
 - Designed as a focused hackathon product pitch
 
 ## Run locally

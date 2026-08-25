@@ -39,10 +39,27 @@ Or use VS Code's Live Server extension for a local preview.
 
 ## Tech stack
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Google Fonts (DM Sans and Fraunces)
+- **HTML5** — page structure and accessible content
+- **CSS3** — responsive layout, dashboard styling, animations, and visual design
+- **Vanilla JavaScript (ES6)** — interactive quizzes, study-helper replies, plan generation, notifications, and focus timer
+- **Google Fonts** — DM Sans, Fraunces, Manrope, and Plus Jakarta Sans
+
+No frameworks, libraries, backend, or paid APIs are required to run this prototype.
+
+## Created by
+
+**Yadnesh**  
+Built for the **iQOO ReSkill Hackathon**.
+
+## Project structure
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Landing page and goal-to-plan experience |
+| `learnova-next.html` | Latest dashboard-first Learnova product design |
+| `app.html` | Interactive feature demo: quiz, timer, study helper, badges, and roadmap |
+| `FEATURES.md` | Complete explanation of Learnova’s proposed features |
+| `README.md` | Project overview, setup details, and technology stack |
 
 ## Future scope
 
